@@ -1,6 +1,6 @@
 {
-  "version": "1.7.2",
-  "url": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Setup-1.7.2.exe",
-  "zipUrl": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-1.7.2.zip",
-  "notes": "1. 新增自动更新功能\n2. 更新说明写在这里"
+  "version": "1.8.0",
+  "url": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Setup-1.8.0.exe",
+  "zipUrl": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-1.8.0.zip",
+  "notes": "1. 新增在线小说网址透明阅读（自动去广告）\n2. 新增自动更新功能\n3. 阅读设置：8 种字体、边距、点击翻页开关"
 }
