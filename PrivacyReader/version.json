@@ -1,5 +1,6 @@
 {
-  "version": "1.8.0",
-  "url": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Setup-1.8.0.exe",
-  "notes": "1. 新增在线小说网址透明阅读（自动去广告）\n2. 新增自动更新功能\n3. 阅读设置：8 种字体、边距、点击翻页开关"
+  "version": "1.8.1",
+  "url": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Setup-1.8.1.exe",
+  "notes": "1. 首页新增书架入口，优化书架和工具栏样式。\n2. 修复空书架提示不显示的问题。\n3. 改进书签和阅读进度的保存方式，降低写入中断导致数据丢失的风险。",
+  "zipUrl": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Portable-1.8.1.zip"
 }
