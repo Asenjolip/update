@@ -1,6 +1,6 @@
 {
-  "version": "1.8.1",
-  "url": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Setup-1.8.1.exe",
-  "notes": "1. 首页新增书架入口，优化书架和工具栏样式。\n2. 修复空书架提示不显示的问题。\n3. 改进书签和阅读进度的保存方式，降低写入中断导致数据丢失的风险。",
-  "zipUrl": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Portable-1.8.1.zip"
+  "version": "1.8.2",
+  "url": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Setup-1.8.2.exe",
+  "notes": "1. 阅读器支持拖动四边和四角调整窗口大小。\n2. 最小宽度从 400 降至 240，窄窗口下自动调整正文边距和工具栏布局。\n3. 优化书架和网址输入框在窄窗口下的显示。",
+  "zipUrl": "https://raw.githubusercontent.com/Asenjolip/update/master/PrivacyReader/PrivacyReader-Portable-1.8.2.zip"
 }
